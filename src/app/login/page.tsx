@@ -25,7 +25,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-white relative overflow-hidden">
       {/* Logo + Login Box */}
-      <div className="w-[333px] p-6 text-center">
+      <div className="w-[470px] p-6 text-center">
         <Image
           src="/Caveman Shield.png"
           alt="Caveman Logo"
@@ -39,17 +39,17 @@ export default function LoginPage() {
         </p>
 
         {/* Login Form */}
-        <form className="space-y-4">
+        <form className="space-y-4 w-[411px] ">
           {/* Email */}
           <div className="text-left">
             <label className="text-sm font-sans-medium text-gray-600">
               Email
             </label>
             <div className="relative mt-1">
-              <Mail className="absolute left-3 top-3 h-4 w-4 text-gray-400" />
+              <Mail className="absolute left-3 top-3 h-[24px] w-[24px] text-gray-400" />
               <input
                 type="email"
-                className="w-full pl-9 pr-3 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
+                className="w-[411px] h-[48px] pl-9 pr-3 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
               />
             </div>
           </div>
@@ -65,19 +65,19 @@ export default function LoginPage() {
               </span>
             </div>
             <div className="relative mt-1">
-              <Lock className="absolute left-3 top-3 h-4 w-4 text-gray-400" />
+              <Lock className="absolute left-3 top-3 h-[24px] w-[24px] text-gray-400" />
               <input
                 type={showPassword ? "text" : "password"}
-                className="w-full pl-9 pr-9 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
+                className="w-[411px] h-[48px] pl-9 pr-9 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
               />
               {showPassword ? (
                 <EyeClosed
-                  className="absolute right-3 top-3 h-4 w-4 text-gray-400 cursor-pointer"
+                  className="absolute right-3 top-3 h-[24px] w-[24px] text-gray-400 cursor-pointer"
                   onClick={() => setShowPassword(false)}
                 />
               ) : (
                 <Eye
-                  className="absolute right-3 top-3 h-4 w-4 text-gray-400 cursor-pointer"
+                  className="absolute right-3 top-3 h-[24px] w-[24px] text-gray-400 cursor-pointer"
                   onClick={() => setShowPassword(true)}
                 />
               )}
@@ -86,7 +86,7 @@ export default function LoginPage() {
 
           <button
             type="submit"
-            className="w-full font-sans bg-black text-white py-2 rounded-xl "
+            className="w-[411px] h-[48px] font-sans bg-black text-white py-2 rounded-xl "
           >
             Continue
           </button>
