@@ -49,7 +49,8 @@ export default function LoginPage() {
               <Mail className="absolute left-3 top-3 h-[24px] w-[24px] text-gray-400" />
               <input
                 type="email"
-                className="w-[411px] h-[48px] pl-9 pr-3 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
+                className="w-[411px] h-[48px] pl-9 pr-3 border border-gray-300 rounded-xl text-sm 
+                          focus:border-2 focus:border-black focus:outline-none"
               />
             </div>
           </div>
@@ -66,10 +67,12 @@ export default function LoginPage() {
             </div>
             <div className="relative mt-1">
               <Lock className="absolute left-3 top-3 h-[24px] w-[24px] text-gray-400" />
-              <input
-                type={showPassword ? "text" : "password"}
-                className="w-[411px] h-[48px] pl-9 pr-9 py-2 border rounded-xl text-sm focus:ring-2 focus:ring-black"
-              />
+              
+                <input
+                  type={showPassword ? "text" : "password"}
+                  className="w-[411px] h-[48px] pl-9 pr-9 border border-gray-300 rounded-xl text-sm 
+                            focus:border-2 focus:border-black focus:outline-none"
+                />
               {showPassword ? (
                 <EyeClosed
                   className="absolute right-3 top-3 h-[24px] w-[24px] text-gray-400 cursor-pointer"
